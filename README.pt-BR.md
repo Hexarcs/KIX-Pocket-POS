@@ -52,4 +52,4 @@ em `QrEncoder.java`). Abra no Android Studio ou compile com Gradle:
 
 ## Licença
 
-Hexarcs Global KIX — infraestrutura empresarial open-source.
+MIT — veja [LICENSE](LICENSE). Hexarcs Global KIX — infraestrutura empresarial open-source.

@@ -1,0 +1,21 @@
+KIX Pocket POS is a native Android point-of-sale terminal for receiving
+Bitcoin Lightning payments — the pocket sibling of KIX-WEB-POS and the
+ESP32 baremetal POS. Single purpose: no store, no cart, no fiat.
+
+How it works:
+
+1. The operator types an amount in satoshis on the big keypad.
+2. The app requests a Lightning invoice from your LNbits instance.
+3. QR code and copyable BOLT11 are shown with an expiry countdown.
+4. The app polls LNbits every 3 seconds until payment is confirmed,
+   then shows a big PAID screen.
+
+Polling tolerates connection drops, which matters on flaky networks.
+
+Configuration: tap the gear icon and set your LNbits API URL and an
+Invoice/read API key (never the Admin key). The key is typed on the
+device and stored only there; no key ships in the APK. A test-connection
+button validates the setup without creating an invoice.
+
+Pure Java, zero third-party dependencies — the QR encoder is built in.
+Amounts are integer satoshis only, with no fiat conversion.

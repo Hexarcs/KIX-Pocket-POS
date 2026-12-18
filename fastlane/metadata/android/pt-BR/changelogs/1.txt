@@ -1,0 +1,1 @@
+Primeira versão: teclado em sats, QR de invoice LNbits, consulta de pagamento, tela PAGO.

@@ -1,0 +1,24 @@
+Categories:
+  - Money
+License: MIT
+AuthorName: Hexarcs
+SourceCode: https://github.com/Hexarcs/KIX-Pocket-POS
+IssueTracker: https://github.com/Hexarcs/KIX-Pocket-POS/issues
+
+AutoName: KIX Pocket POS
+
+RepoType: git
+Repo: https://github.com/Hexarcs/KIX-Pocket-POS.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1
