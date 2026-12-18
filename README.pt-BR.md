@@ -7,6 +7,18 @@ Terminal de ponto de venda Android nativo para receber pagamentos
 [KIX-WEB-POS](https://github.com/Hexarcs/KIX-WEB-POS) e do POS ESP32
 baremetal. Propósito único: sem loja, sem carrinho, sem moeda fiduciária.
 
+## Instalar via F-Droid (repositório Hexarcs)
+
+O KIX Pocket POS é distribuído pelo repositório F-Droid oficial da
+Hexarcs. No app F-Droid: **Configurações → Repositórios → +** e adicione:
+
+```
+https://hexarcs.com.br/static/fdroid/repo?fingerprint=C59E6743600F147C3F9816CEBAA807BD883FB32B0A9E31FED82B22C90B991D6E
+```
+
+Depois busque por "KIX Pocket POS" e instale. As atualizações chegam
+pelo F-Droid como qualquer outro app.
+
 ## Como funciona
 
 1. O operador digita o valor em satoshis no teclado grande.

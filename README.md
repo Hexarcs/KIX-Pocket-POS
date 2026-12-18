@@ -7,6 +7,18 @@ payments — the pocket sibling of
 [KIX-WEB-POS](https://github.com/Hexarcs/KIX-WEB-POS) and the ESP32
 baremetal POS. Single purpose, no store, no cart, no fiat.
 
+## Install via F-Droid (Hexarcs repository)
+
+KIX Pocket POS is distributed through the official Hexarcs F-Droid
+repository. In the F-Droid app: **Settings → Repositories → +** and add:
+
+```
+https://hexarcs.com.br/static/fdroid/repo?fingerprint=C59E6743600F147C3F9816CEBAA807BD883FB32B0A9E31FED82B22C90B991D6E
+```
+
+Then search for "KIX Pocket POS" and install. Updates arrive through
+F-Droid like any other app.
+
 ## How it works
 
 1. The operator types an amount in satoshis on the big keypad.
