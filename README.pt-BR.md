@@ -9,15 +9,16 @@ baremetal. Propósito único: sem loja, sem carrinho, sem moeda fiduciária.
 
 ## Instalar via F-Droid (repositório Hexarcs)
 
-O KIX Pocket POS é distribuído pelo repositório F-Droid oficial da
-Hexarcs. No app F-Droid: **Configurações → Repositórios → +** e adicione:
+1. No app F-Droid, abra **Configurações → Repositórios → +**.
+2. Cole a URL do repositório abaixo — ou escaneie o QR code.
+3. Busque por **KIX Pocket POS** e instale. As atualizações chegam
+   pelo F-Droid como qualquer outro app.
 
 ```
 https://hexarcs.com.br/static/fdroid/repo?fingerprint=C59E6743600F147C3F9816CEBAA807BD883FB32B0A9E31FED82B22C90B991D6E
 ```
 
-Depois busque por "KIX Pocket POS" e instale. As atualizações chegam
-pelo F-Droid como qualquer outro app.
+![QR code do repositório F-Droid da Hexarcs](docs/qr-repositorio-fdroid.png)
 
 ## Como funciona
 
