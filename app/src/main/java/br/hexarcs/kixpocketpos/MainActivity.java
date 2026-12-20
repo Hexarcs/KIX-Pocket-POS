@@ -247,7 +247,14 @@ public class MainActivity extends Activity {
                 if (bolt11.isEmpty() || paymentHash.isEmpty()) throw new Exception("Resposta do LNbits sem bolt11/payment_hash");
                 long expiry = resp.optLong("expiry", 3600);
                 expiryEpochSec = System.currentTimeMillis() / 1000 + expiry;
-                handler.post(() -> showCharge(sats, bolt11));
+                handler.post(() -> {
+                    try { showCharge(sats, bolt11); }
+                    catch (Exception ex) {
+                        generateBtn.setEnabled(true);
+                        generateBtn.setText("⚡ Gerar invoice");
+                        Toast.makeText(this, "Erro ao mostrar invoice: " + ex.getMessage(), Toast.LENGTH_LONG).show();
+                    }
+                });
             } catch (Exception e) {
                 handler.post(() -> {
                     generateBtn.setEnabled(true);

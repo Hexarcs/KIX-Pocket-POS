@@ -6,7 +6,7 @@ import java.util.List;
 /**
  * Encoder QR compacto em Java puro (sem dependencias).
  * Modo alfanumerico (ideal pra BOLT11 em maiusculas), nivel L,
- * versoes 1..10, mascara fixa 0. Retorna matriz de modulos [y][x].
+ * versoes 1..15, mascara fixa 0. Retorna matriz de modulos [y][x].
  */
 public final class QrEncoder {
 
@@ -23,12 +23,18 @@ public final class QrEncoder {
         {242, 24, 2, 97, 0, 0},
         {292, 30, 2, 116, 0, 0},
         {346, 18, 2, 68, 2, 69},
+        {404, 20, 4, 81, 0, 0},
+        {466, 24, 2, 92, 2, 93},
+        {532, 26, 4, 107, 0, 0},
+        {581, 30, 3, 115, 1, 116},
+        {655, 22, 5, 87, 1, 88},
     };
     private static final int[][] ALIGN = {
         {}, {6, 18}, {6, 22}, {6, 26}, {6, 30},
         {6, 34}, {6, 22, 38}, {6, 24, 42}, {6, 26, 46}, {6, 28, 50},
+        {6, 30, 54}, {6, 32, 58}, {6, 34, 62}, {6, 26, 46, 66}, {6, 26, 48, 70},
     };
-    private static final int[] REMAINDER = {0, 7, 7, 7, 7, 7, 0, 0, 0, 0};
+    private static final int[] REMAINDER = {0, 7, 7, 7, 7, 7, 0, 0, 0, 0, 4, 4, 4, 4, 4};
 
     private QrEncoder() {}
 
@@ -39,7 +45,7 @@ public final class QrEncoder {
         }
         int version = -1;
         int dataCw = 0;
-        for (int v = 1; v <= 10; v++) {
+        for (int v = 1; v <= 15; v++) {
             int[] t = TABLE_L[v - 1];
             int dc = t[2] * t[3] + t[4] * t[5];
             int countBits = v <= 9 ? 9 : 11;
